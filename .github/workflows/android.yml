@@ -51,3 +51,5 @@ jobs:
         with:
           name: UzoneAI-APK
           path: extracted/**/build/outputs/apk/debug/*.apk
+        with:
+          packages: platform-tools
