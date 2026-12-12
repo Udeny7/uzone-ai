@@ -26,7 +26,7 @@ jobs:
           find /usr/local/lib/android /usr/lib/android-sdk -name sdkmanager -type f 2>/dev/null | head -20
 
       - name: Extract project
-        run: unzip -q UzoneAI_Android_Project.zip -d extracted
+        run: unzip -q UzoneAI_Android_Project_Pollinations.zip -d extracted
 
       - name: Build APK
         run: |
